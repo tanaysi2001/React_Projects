@@ -1,0 +1,153 @@
+/* ---------- Search Bar ---------- */
+.search {
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #222;
+  margin-top: 25px;
+  width: 420px;
+  border: 1px solid #333;
+  color: #ddd;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search:focus {
+  border-color: #be4242;
+  box-shadow: 0 0 10px rgba(190, 66, 66, 0.4);
+}
+
+/* ---------- Page Container ---------- */
+.searchPage {
+  min-height: 100vh;
+  background-color: #121212;
+  padding: 30px;
+  border-radius: 12px;
+  color: #f5f5f5;
+  font-family: "Inter", sans-serif;
+  margin-top:10px;
+}
+
+/* ---------- Each Paste Card ---------- */
+.searchContainer {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  margin: 20px auto;
+  padding: 20px 25px;
+  border-radius: 12px;
+  max-width: 700px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.25s ease-in-out;
+}
+
+.searchContainer:hover {
+  border-color: #be4242;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(190, 66, 66, 0.2);
+}
+
+/* ---------- Title & Content ---------- */
+.searchContainer > div:first-child {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+
+.searchContainer > div:nth-child(2) {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* ---------- Button Section ---------- */
+.buttonSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.buttonSection button {
+  background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+  color: #f5f5f5;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.buttonSection button:hover {
+  background: #be4242;
+  border-color: #be4242;
+  box-shadow: 0 0 8px rgba(190, 66, 66, 0.4);
+}
+
+.buttonSection a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Date ---------- */
+.searchContainer > div:last-child {
+  text-align: right;
+  color: #777;
+  font-size: 12px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.shareWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.shareToggle {
+  position: relative;
+  z-index: 2;
+}
+
+.shareDropdown {
+  position: absolute;
+  top: 40px; /* below the button */
+  left: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 2px 10px rgba(248, 244, 244, 0.15);
+  animation: fadeIn 0.2s ease-out;
+  z-index: 10;
+}
+
+.shareDropdown svg {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.shareDropdown svg:hover {
+  transform: scale(1.2);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

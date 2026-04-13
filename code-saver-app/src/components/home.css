@@ -1,0 +1,72 @@
+/* Overall layout */
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #1e1e1e;
+  padding: 40px 20px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+/* Title input */
+.input {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #272525;
+  margin-top: 20px;
+  width: 400px;
+  border: 1px solid #444;
+  color: rgb(184, 155, 155);
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus {
+  border-color: #be4242;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+/* Paste content area */
+textarea {
+  padding: 16px;
+  border-radius: 12px;
+  background: #272525;
+  margin-top: 20px;
+  width: 400px;
+  border: 1px solid #444;
+  color: rgb(184, 155, 155);
+  font-size: 15px;
+  resize: none;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #888;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+}
+
+/* Create/Update button */
+button {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #be4242;
+  transform: translateY(-2px);
+}

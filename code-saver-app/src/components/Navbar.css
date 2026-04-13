@@ -1,0 +1,13 @@
+.navbar{
+    display:flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap:10px;
+}
+.colors{
+    color:white;
+}
+body{
+    display: flex;
+    justify-content: center;
+}
